@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #eef2f7;
+}
+
+h2 {
+  color: #1b2a49;
+}
+
+input, select {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 14px;
+  background-color: #1b2a49;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #16213e;
+}
+
+table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th {
+  background-color: #1b2a49;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+}

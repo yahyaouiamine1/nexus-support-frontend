@@ -1,0 +1,293 @@
+.ns-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(140deg, #0f172a, #1e3a8a);
+  padding: 24px;
+}
+
+.ns-auth-card {
+  width: min(100%, 440px);
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24);
+}
+
+.ns-auth-card h1 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.ns-auth-card p {
+  color: #64748b;
+  margin: 8px 0 20px;
+}
+
+.ns-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ns-auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #1e293b;
+}
+
+.ns-auth-form input,
+.ns-form-grid input,
+.ns-form-grid select,
+.ns-search {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.92rem;
+}
+
+.ns-row {
+  display: flex;
+  gap: 8px;
+}
+
+.ns-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.ns-btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.ns-btn-danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.ns-link-btn {
+  border: none;
+  background: none;
+  color: #2563eb;
+  text-align: left;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.ns-error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 0.84rem;
+}
+
+.ns-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background: #f1f5f9;
+}
+
+.ns-sidebar {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ns-brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 10px 12px 18px;
+}
+
+.ns-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ns-nav-note {
+  margin: 0 12px 8px;
+  font-size: 0.72rem;
+  color: #94a3b8;
+}
+
+.ns-nav-item,
+.ns-menu-toggle {
+  border: none;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: #e2e8f0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.ns-menu-toggle {
+  color: #93c5fd;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.ns-nav-item:hover,
+.ns-menu-toggle:hover,
+.ns-nav-item.active {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.ns-submenu {
+  margin-left: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ns-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.ns-topbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ns-topbar h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.ns-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ns-search {
+  width: 240px;
+}
+
+.ns-user-pill {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 6px 12px;
+  min-width: 150px;
+}
+
+.ns-user-pill strong {
+  font-size: 0.82rem;
+}
+
+.ns-user-pill span {
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+.ns-content {
+  padding: 20px;
+}
+
+.ns-grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+
+.ns-card {
+  border-top: 4px solid #2563eb;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.ns-card-title {
+  margin: 0;
+  color: #64748b;
+}
+
+.ns-card-value {
+  margin: 8px 0 0;
+  color: #0f172a;
+  font-size: 1.55rem;
+}
+
+.ns-panel {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.ns-panel h2 {
+  margin-top: 0;
+}
+
+.ns-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.ns-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #334155;
+  font-size: 0.88rem;
+}
+
+.ns-table-wrapper {
+  overflow-x: auto;
+}
+
+.ns-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ns-table th,
+.ns-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px;
+  text-align: left;
+}
+
+.ns-table th {
+  background: #f8fafc;
+}
+
+@media (max-width: 900px) {
+  .ns-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ns-sidebar {
+    display: none;
+  }
+
+  .ns-topbar {
+    flex-direction: column;
+  }
+
+  .ns-topbar-actions {
+    flex-wrap: wrap;
+  }
+}
